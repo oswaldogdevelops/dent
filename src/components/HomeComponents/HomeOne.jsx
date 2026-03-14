@@ -41,18 +41,18 @@ export default function Home() {
 
   const features = [
     {
-      icon: <WorkspacePremiumIcon sx={{ fontSize: 45 }} color="primary" />,
+      icon: <WorkspacePremiumIcon sx={{ fontSize: 43 }} color="primary" />,
       title: 'Profesionales Certificados',
       description:
         'Equipo de dentistas con más de 15 años de experiencia comprobada.',
     },
     {
-      icon: <GroupsIcon sx={{ fontSize: 45 }} color="primary" />,
+      icon: <GroupsIcon sx={{ fontSize: 43 }} color="primary" />,
       title: 'Atención Personalizada',
       description: 'Tratamientos adaptados a cada paciente.',
     },
     {
-      icon: <CalendarMonthIcon sx={{ fontSize: 45 }} color="primary" />,
+      icon: <CalendarMonthIcon sx={{ fontSize: 43 }} color="primary" />,
       title: 'Horarios Flexibles',
       description: 'Citas disponibles de lunes a sábado.',
     },
@@ -129,14 +129,14 @@ export default function Home() {
       <Box component="section" sx={{ py: 10, bgcolor: '#f9fafb' }}>
         <Container maxWidth="xl">
           <Typography
-            variant="h4"
+            variant="h5"
             align="center"
             sx={{ mb: 8, fontWeight: 'bold' }}
           >
             ¿Por Qué Elegirnos?
           </Typography>
 
-          <Grid container spacing={4} alignItems="stretch">
+          <Grid container spacing={2} alignItems="stretch">
             {features.map((feature, index) => (
               <Grid
                 item
