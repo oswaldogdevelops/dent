@@ -41,18 +41,18 @@ export default function Home() {
 
   const features = [
     {
-      icon: <WorkspacePremiumIcon sx={{ fontSize: 48 }} color="primary" />,
+      icon: <WorkspacePremiumIcon sx={{ fontSize: 45 }} color="primary" />,
       title: 'Profesionales Certificados',
       description:
         'Equipo de dentistas con más de 15 años de experiencia comprobada.',
     },
     {
-      icon: <GroupsIcon sx={{ fontSize: 48 }} color="primary" />,
+      icon: <GroupsIcon sx={{ fontSize: 45 }} color="primary" />,
       title: 'Atención Personalizada',
       description: 'Tratamientos adaptados a cada paciente.',
     },
     {
-      icon: <CalendarMonthIcon sx={{ fontSize: 48 }} color="primary" />,
+      icon: <CalendarMonthIcon sx={{ fontSize: 45 }} color="primary" />,
       title: 'Horarios Flexibles',
       description: 'Citas disponibles de lunes a sábado.',
     },
